@@ -1,0 +1,7 @@
+services:
+    node:
+        image: kohirens/circleci-go:${BUILD_VER:-dev}
+        build:
+            dockerfile: Dockerfile
+            context: .
+        command: start.sh
